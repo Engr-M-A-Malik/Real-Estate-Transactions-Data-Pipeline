@@ -1,0 +1,57 @@
+{
+  "mappings": {
+    "properties": {
+      "id":                       { "type": "keyword" },
+      "status":                   { "type": "keyword" },
+      "price":                    { "type": "long" },
+      "bedrooms":                 { "type": "integer" },
+      "bathrooms":                { "type": "integer" },
+      "square_feet":              { "type": "integer" },
+      "address_line_1":           { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "address_line_2":           { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "street_number":            { "type": "keyword" },
+      "street_name":              { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "street_type":              { "type": "keyword" },
+      "pre_direction":            { "type": "keyword" },
+      "unit_type":                { "type": "keyword" },
+      "unit_number":              { "type": "keyword" },
+      "city":                     { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "state":                    { "type": "keyword" },
+      "zip_code":                 { "type": "keyword" },
+      "full_address":             { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "latitude":                 { "type": "float" },
+      "longitude":                { "type": "float" },
+      "location":                 { "type": "geo_point" },
+      "compass_property_id":      { "type": "keyword" },
+      "property_type":            { "type": "keyword" },
+      "year_built":               { "type": "integer" },
+      "presented_by":             { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "presented_by_first_name":  { "type": "keyword" },
+      "presented_by_middle_name": { "type": "keyword" },
+      "presented_by_last_name":   { "type": "keyword" },
+      "brokered_by":              { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "presented_by_mobile":      { "type": "keyword" },
+      "mls":                      { "type": "keyword" },
+      "list_date":                { "type": "date", "format": "yyyy-MM-dd" },
+      "pending_date":             { "type": "date", "format": "yyyy-MM-dd" },
+      "open_house_events": {
+        "type": "nested",
+        "properties": {
+          "oh_start_time":    { "type": "date", "format": "yyyy-MM-dd HH:mm:ss" },
+          "oh_company":       { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+          "oh_contact_name":  { "type": "text", "fields": { "keyword": { "type": "keyword" } } }
+        }
+      },
+      "listing_office_id":        { "type": "keyword" },
+      "listing_agent_id":         { "type": "keyword" },
+      "email_1":                  { "type": "keyword" },
+      "email_2":                  { "type": "keyword" },
+      "page_link":                { "type": "keyword" },
+      "scraped_date":             { "type": "date", "format": "yyyy-MM-dd" }
+    }
+  },
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 1
+  }
+}

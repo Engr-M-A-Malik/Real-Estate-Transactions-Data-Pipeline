@@ -1,0 +1,5 @@
+# Lambda Layer dependencies
+pandas==2.2.3
+snowflake-connector-python==3.12.3
+elasticsearch==8.17.0
+python-slugify==8.0.4
